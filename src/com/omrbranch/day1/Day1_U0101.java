@@ -61,6 +61,14 @@ public class Day1_U0101 {
 		day1.t0101_LaunchOmrBranch();
 		day1.t0102_TraininginOmr();
 		day1.t0103_GreensTech();
+		
+		System.out.println("java");
+		System.out.println("selenium");
+		System.out.println("playwrite");
+		System.out.println("sql");
+		System.out.println("BBD");
+		
+		
 	}
 
 }
