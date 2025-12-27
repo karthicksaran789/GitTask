@@ -61,6 +61,13 @@ public class Day1_U0101 {
 		day1.t0101_LaunchOmrBranch();
 		day1.t0102_TraininginOmr();
 		day1.t0103_GreensTech();
+		
+		System.out.println("integer");
+		System.out.println("character");
+		System.out.println("float");
+		System.out.println("boolean");
+		System.out.println("string");
+		System.out.println("double");
 	}
 
 }
