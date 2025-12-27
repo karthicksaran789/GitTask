@@ -68,6 +68,18 @@ public class Day1_U0101 {
 		System.out.println("boolean");
 		System.out.println("string");
 		System.out.println("double");
+		System.out.println("integer");
+		System.out.println("character");
+		System.out.println("float");
+		System.out.println("boolean");
+		System.out.println("string");
+		System.out.println("double");
+		System.out.println("integer");
+		System.out.println("character");
+		System.out.println("float");
+		System.out.println("boolean");
+		System.out.println("string");
+		System.out.println("double");
 	}
 
 }
